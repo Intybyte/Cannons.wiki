@@ -14,7 +14,7 @@ While WorldEdit schematics are still supported, they can't handle custom blocks,
 
 - [ItemAdder](https://polymart.org/product/1851/itemsadder)
 
-- [Nexo](https://polymart.org/product/6901/nexo) : Only blocks are supported and will be supported, furniture won't work
+- [Nexo](https://polymart.org/product/6901/nexo) : Only blocks are supported and furniture of size 1.
 
 ## Planned to support
 
