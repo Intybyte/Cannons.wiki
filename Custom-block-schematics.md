@@ -1,5 +1,3 @@
-# Custom Block Schematics
-
 Cannons allows since version 3.5.0 to make schematics with custom blocks, however there are some limitations and you need to create them in a specific way.
 
 While WorldEdit schematics are still supported, they can't handle custom blocks, and never will, so you need to use our own schematic commands:
