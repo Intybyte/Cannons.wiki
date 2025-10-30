@@ -11,7 +11,7 @@ Other than allowing cannons to move properly we also define a custom tag usable 
 
 ```yml
 maxCannons:
-    <cannonName>: <quantity>
+    <designName>: <quantity>
 ```
 
 Example:
