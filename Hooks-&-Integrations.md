@@ -7,9 +7,9 @@ Cannons works together with other plugins:
 
 ## Movecraft
 
-This is for 3.4.3+, as most of the tags are new
-Other than allowing cannons to move properly we also define a custom tag usable in your `.craft` files:
-Note: the designID is the filename of the design
+This is for 3.4.3+, as most of the tags are new </br>
+Other than allowing cannons to move properly we also define a custom tag usable in your `.craft` files: </br>
+Note: the designID is the filename of the design </br>
 
 ### Max and Min cannons
 
