@@ -2,7 +2,7 @@ While there are some default cannon designs you can build and use, you can also 
 - [Design Definition](#design-definition)
 - [Schematic](#schematic)
 
-The files will have a different extension, but to let cannons understand that they are the same cannon, hey must have the same name, reason why we have:
+The files will have a different extension, but to let cannons understand that they are the same cannon, hey must have the same name, said name will be also indentify the cannon type and will be often referred to as `designID`, so for a cannon with id `classic` we will have:
 - classic.yml
 - classic.schematic
 
