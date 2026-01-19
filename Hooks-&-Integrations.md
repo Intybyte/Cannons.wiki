@@ -30,12 +30,12 @@ Examples:
 maxCannons:
     6 inch: N1 # only one allowed
     Basic cannon: 0.01 # maximum one per hundred blocks
-    [classic, ironCannon]; N3 # the sum of the classic and ironCannon cannons cannot exceed 3
+    [classic, ironCannon]: N3 # the sum of the classic and ironCannon cannons cannot exceed 3
 
 minCannons:
     6 inch: N1 # at least one allowed
     Basic cannon: 0.01 # at least one per hundred blocks
-    [classic, ironCannon]; N3 # the sum of the classic and ironCannon cannons must be at least 3 or above
+    [classic, ironCannon]: N3 # the sum of the classic and ironCannon cannons must be at least 3 or above
 ```
 
 ### Mass limits
