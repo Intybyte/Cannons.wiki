@@ -254,7 +254,7 @@ You are going to need this if you want to make modifications to the way the proj
 
 Format
 ```yml
-"<my_server_name>:<my_server_projectile>": 
+"<my_server_name>:<my_server_projectile>": # also called base projectile definition key
    entity: <entityType> https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html
 
    # these fields are used to change how the projectiles behave,
